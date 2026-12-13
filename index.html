@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>個人首頁</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, #f3f5fb 0%, #eef3ff 100%);
+      color: #1f2430;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 24px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.92);
+      width: 100%;
+      max-width: 560px;
+      padding: 28px 24px 24px;
+      border-radius: 24px;
+      box-shadow: 0 18px 45px rgba(39, 54, 86, 0.12);
+      border: 1px solid rgba(149, 165, 190, 0.18);
+      backdrop-filter: blur(8px);
+    }
+
+    .profile-header {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 22px;
+      text-align: left;
+    }
+
+    .avatar {
+      width: 110px;
+      height: 110px;
+      border-radius: 26px;
+      object-fit: cover;
+      border: 4px solid #edf1ff;
+      box-shadow: 0 12px 24px rgba(80, 98, 155, 0.15);
+      flex-shrink: 0;
+    }
+
+    .profile-meta {
+      flex: 1;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      font-weight: 700;
+      color: #4258b4;
+      background: #edf2ff;
+      padding: 7px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .name {
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      margin-bottom: 6px;
+    }
+
+    .bio {
+      font-size: 0.96rem;
+      color: #58657d;
+      line-height: 1.6;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .btn {
+      display: block;
+      padding: 12px 16px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #1b1d24 0%, #30384c 100%);
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+      box-shadow: 0 10px 20px rgba(18, 24, 37, 0.12);
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 12px 22px rgba(18, 24, 37, 0.18);
+      opacity: 0.96;
+    }
+
+    .resume {
+      margin: 0 auto;
+      padding: 18px 16px 4px;
+      border-radius: 18px;
+      background: linear-gradient(180deg, #f8faff 0%, #f3f7ff 100%);
+      border: 1px solid #e5ebff;
+      text-align: left;
+    }
+
+    .resume-title {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      color: #7582ab;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .resume-grid {
+      display: grid;
+      gap: 14px;
+    }
+
+    .resume-box {
+      background: #ffffff;
+      border: 1px solid #edf1ff;
+      border-radius: 14px;
+      padding: 14px 14px 12px;
+      box-shadow: 0 8px 18px rgba(118, 132, 182, 0.08);
+    }
+
+    .resume-box h2,
+    .resume-box h3 {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+      color: #25314a;
+    }
+
+    .resume-text,
+    .resume-list {
+      font-size: 0.9rem;
+      line-height: 1.75;
+      color: #4d5d7a;
+    }
+
+    .resume-list {
+      list-style: disc;
+      padding-left: 1.2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card">
+    <div class="profile-header">
+      <img src="https://media.licdn.com/dms/image/v2/D5603AQEio9hIlPinWA/profile-displayphoto-scale_400_400/B56ZmAfkjoJ4Ag-/0/1758797385255?e=1798675200&v=beta&t=9I-RsT0oaVVzcua78SfY-AwZwVJemf8Vy9cWzl_es98" alt="個人頭像" class="avatar">
+
+      <div class="profile-meta">
+        <span class="badge">Creative</span>
+        <h1 class="name">李志祥</h1>
+        <p class="bio">對的堅持，無懼到底</p>
+      </div>
+    </div>
+
+    <nav class="links">
+      <a href="https://www.linkedin.com/in/%E5%BF%97%E7%A5%A5-%E6%9D%8E-4358b717b/?isSelfProfile=true" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn</a>
+      <a href="mailto:chsianglee@gmail.com" class="btn">Email 聯絡我</a>
+    </nav>
+
+    <section class="resume" aria-label="個人履歷">
+      <div class="resume-title">Profile</div>
+
+      <div class="resume-grid">
+        <div class="resume-box">
+          <h2>個人簡介</h2>
+          <p class="resume-text">現任營運部負責人，全面統籌全台物流營運體系，掌管網絡規劃、收派運輸、調度監控、工程技術、物資資產與物業設施等專業管理組織。具備千人規模人工成本精算及激勵機制，並結合大規模現場物流營運的跨界複合管理背景。善於運用數據分析與流程標準化，推動全網降本增效與服務品質升級。核心管理範疇為全網網絡與運力審定、末端收派與車隊管理、樞紐工程與設備導入、營運預算與物業資產、應急調度與安全生產等。</p>
+        </div>
+
+        <div class="resume-box">
+          <h3>個人興趣</h3>
+          <ul class="resume-list">
+            <li>閱讀與學習，持續提升自我與視野。</li>
+            <li>旅遊與冒險，喜歡接觸不同文化與生活方式。</li>
+            <li>運動與健康，維持正向能量與穩定生活節奏。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
